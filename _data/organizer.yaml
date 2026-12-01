@@ -2,8 +2,12 @@
   venue-shorthand: VISxAI
   venue-at: IEEE VIS
   years:
-    - year: 2024
+    - year: 2026
       url: http://visxai.io/
+    - year: 2025
+      url: http://visxai.io/2025
+    - year: 2024
+      url: http://visxai.io/2024
     - year: 2023
       url: http://visxai.io/2023
     - year: 2022
@@ -14,3 +18,9 @@
       url: http://visxai.io/2020
     - year: 2019
       url: http://visxai.io/2019
+
+- venue: IEEE Visualization
+  venue-shorthand: VIS
+  years: 
+    - year: 2026
+      url: https://ieeevis.org/year/2026/welcome

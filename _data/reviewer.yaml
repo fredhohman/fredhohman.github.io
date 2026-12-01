@@ -1,6 +1,12 @@
 - venue: ACM Conference on Human Factors in Computing Systems
   venue-shorthand: CHI
   years:
+    - year: 2027
+      url: https://chi2027.acm.org/
+    - year: 2026
+      url: https://chi2026.acm.org/
+    - year: 2025
+      url: https://chi2025.acm.org/
     - year: 2024
       url: https://chi2024.acm.org/
     - year: 2023
@@ -21,24 +27,26 @@
 - venue: IEEE Visualization
   venue-shorthand: VIS
   years: 
+    - year: 2026
+      url: https://ieeevis.org/year/2026/welcome
     - year: 2025
-      url: http://ieeevis.org/year/2025/welcome
+      url: https://ieeevis.org/year/2025/welcome
     - year: 2024
-      url: http://ieeevis.org/year/2024/welcome
+      url: https://ieeevis.org/year/2024/welcome
     - year: 2023
-      url: http://ieeevis.org/year/2023/welcome
+      url: https://ieeevis.org/year/2023/welcome
     - year: 2022
-      url: http://ieeevis.org/year/2022/welcome
+      url: https://ieeevis.org/year/2022/welcome
     - year: 2021
-      url: http://ieeevis.org/year/2021/welcome
+      url: https://ieeevis.org/year/2021/welcome
     - year: 2020
-      url: http://ieeevis.org/year/2020/welcome
+      url: https://ieeevis.org/year/2020/welcome
     - year: 2019
-      url: http://ieeevis.org/year/2019/welcome
+      url: https://ieeevis.org/year/2019/welcome
     - year: 2018
-      url: http://ieeevis.org/year/2018/welcome
+      url: https://ieeevis.org/year/2018/welcome
     - year: 2017
-      url: http://ieeevis.org/year/2017/welcome
+      url: https://ieeevis.org/year/2017/welcome
 
 - venue: ACM Transactions on Computer-Human Interaction
   venue-shorthand: TOCHI
@@ -91,6 +99,8 @@
 - venue: ACM User Interface Software and Technology Symposium
   venue-shorthand: UIST
   years:
+    - year: 2026
+      url: https://uist.acm.org/2026/
     - year: 2021
       url: https://uist.acm.org/uist2021/
     - year: 2020
