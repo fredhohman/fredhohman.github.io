@@ -1,9 +1,26 @@
+- title: "Faster Retrieval for Better, More Efficient RAG"
+  # description: 
+  month: "Nov"
+  year: 2026
+  url: https://machinelearning.apple.com/research/faster-retrieval
+
+- title: "Local and Distributed Large LLM Inference with MLX and RDMA on Mac Studio"
+  # description: 
+  month: "Oct"
+  year: 2026
+  url: https://machinelearning.apple.com/research/mlx-distributed-inference
+
+- title: "Introducing the Third Generation of Apple's Foundation Models"
+  # description: 
+  month: "June"
+  year: 2026
+  url: https://machinelearning.apple.com/research/introducing-third-generation-of-apple-foundation-models
+
 - title: "ParaRNN: Large-Scale Nonlinear RNNs, Trainable in Parallel"
   # description: 
   month: "Apr"
   year: 2026
-  url: https://machinelearning.apple.com/research/exploring-llms-mlx-m5
-  date: 2026
+  url: https://machinelearning.apple.com/research/large-scale-rnns
 
 - title: Exploring LLMs with MLX and the Neural Accelerators in the M5 GPU
   # description: 
